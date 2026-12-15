@@ -162,6 +162,19 @@ h3.ph{font-size:20px;margin:0 0 12px}
 .contact .btn:focus-visible{outline-color:#fff}
 footer{font-size:13px;color:var(--mut);padding-block:28px}
 
+.offer{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-bottom:24px}
+.offer .sub .price{font-family:"Plus Jakarta Sans",sans-serif;font-size:30px;font-weight:800;color:var(--acct);margin:0;line-height:1.1}
+.offer .sub .price small{font-family:Inter,sans-serif;font-size:14px;font-weight:500;color:var(--mut);margin-left:6px}
+.sample{background:var(--soft);border-radius:20px;padding:22px 24px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px 28px;align-items:center}
+.sample h3{font-size:20px;margin:0 0 4px}.sample p{margin:0;color:var(--mut);font-size:15px}
+.article{max-width:760px;margin:0 auto;font-size:16.5px}
+.article h2{font-size:24px;margin:34px 0 10px}
+.article p,.article li{margin:0 0 12px}
+.article table{border-collapse:collapse;width:100%;font-size:15px;margin:6px 0 18px}
+.article th,.article td{border-bottom:1px solid var(--hair);padding:8px 10px 8px 0;text-align:left}
+.article th{border-bottom:1px solid var(--ink)}
+.article td:not(:first-child),.article th:not(:first-child){text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+@media(max-width:720px){.offer{grid-template-columns:minmax(0,1fr)}.sample{grid-template-columns:minmax(0,1fr)}}
 .view{display:none}
 body.v .home{display:none}
 .view.on{display:block}
@@ -196,7 +209,7 @@ table.sheet{border-collapse:collapse;width:100%;min-width:760px;font-size:14px;l
 </style>
 </head>
 <body>
-<header class="top band"><div class="wrap"><a class="brand" href="#top"><img src="headshot.jpg" width="480" height="480" alt="">Sydney Westrick</a><nav aria-label="Sections"><a href="#memos">Memos</a><a href="#about">About</a><a href="#resume">Resume</a><a href="#writing">Writing</a><a href="#contact">Contact</a></nav><a class="btn pri sm" href="files/Sydney-Westrick-Resume.pdf" data-dl="Sydney-Westrick-Resume.pdf" target="_blank" rel="noopener">Download resume</a></div></header>
+<header class="top band"><div class="wrap"><a class="brand" href="#top"><img src="headshot.jpg" width="480" height="480" alt="">Sydney Westrick</a><nav aria-label="Sections"><a href="#memos">Memos</a><a href="#reads">Club credit reads</a><a href="#about">About</a><a href="#resume">Resume</a><a href="#writing">Writing</a><a href="#contact">Contact</a></nav><a class="btn pri sm" href="files/Sydney-Westrick-Resume.pdf" data-dl="Sydney-Westrick-Resume.pdf" target="_blank" rel="noopener">Download resume</a></div></header>
 
 <main class="home" id="top">
 <section class="band hero"><div class="wrap hgrid">
@@ -289,6 +302,17 @@ table.sheet{border-collapse:collapse;width:100%;min-width:760px;font-size:14px;l
 </ul>
 </div></section>
 
+<section class="band" id="reads"><div class="wrap">
+<h2 class="sec">Club credit reads</h2>
+<p class="lede">I write credit reads on single football clubs for lenders, investors and buyers. Each one covers the debt stack and who is owed, tax and wage arrears, owner loans, league and regulator risk, what breaks first, and what a lender would get back if it went wrong. I focus on clubs outside the Big 5 leagues and below the top flight, where the numbers are hardest to find.</p>
+<div class="offer">
+<div class="sub"><h3>Club credit read</h3><p class="price">$2,000<small>flat, about £1,550 / €1,860</small></p><p>One club, 8 to 12 pages, about five working days.</p></div>
+<div class="sub"><h3>Watchlist retainer</h3><p class="price">$2,500<small>a month, about £1,940 / €2,325</small></p><p>Up to five clubs updated monthly, a note when something changes, and one full read a quarter.</p></div>
+</div>
+<div class="sample"><div><h3>See a sample: Derby County</h3><p>The owner has lent £104.4m ($134.4m / €125.0m) interest free, and a sale decides who carries it. Flat fees only. I don't take commissions or success fees. To ask about a club, email me or message me on LinkedIn.</p></div><div class="acts"><a class="btn pri sm" href="#derby-read">Read the sample</a><a class="btn sm" href="files/Sydney-Westrick-Derby-County-credit-read.pdf" data-dl="Sydney-Westrick-Derby-County-credit-read.pdf" target="_blank" rel="noopener">PDF</a><a class="btn sm" href="mailto:westrick.det012@gmail.com?subject=Club%20credit%20read">Email me</a></div></div>
+<p class="disc">For information only. Not investment advice. Conversions at the ECB reference rate of 14 December 2026.</p>
+</div></section>
+
 <section class="band" id="about"><div class="wrap">
 <h2 class="sec">About me</h2>
 <p class="lede">From real-time market news to deal seats in private equity and private credit, then to a research desk of my own.</p>
@@ -314,6 +338,7 @@ table.sheet{border-collapse:collapse;width:100%;min-width:760px;font-size:14px;l
 <h3 class="ph" style="margin-top:12px">Documents</h3>
 <ul class="docs">
 <li><div><b>Resume</b><span>PDF, one page</span></div><a class="btn pri sm" href="files/Sydney-Westrick-Resume.pdf" data-dl="Sydney-Westrick-Resume.pdf" target="_blank" rel="noopener">Download</a></li>
+<li><div><b>Derby County: club credit read (sample)</b><span>PDF, 3 pages</span></div><a class="btn sm" href="files/Sydney-Westrick-Derby-County-credit-read.pdf" data-dl="Sydney-Westrick-Derby-County-credit-read.pdf" target="_blank" rel="noopener">Download</a></li>
 <li><div><b>AC Milan refinancing: credit memo</b><span>PDF, 11 pages</span></div><a class="btn sm" href="files/Sydney-Westrick-AC-Milan-credit-memo.pdf" data-dl="Sydney-Westrick-AC-Milan-credit-memo.pdf" target="_blank" rel="noopener">Download</a></li>
 <li><div><b>AC Milan refinancing: credit model</b><span>Excel workbook with live formulas</span></div><a class="btn sm" href="files/Sydney-Westrick-AC-Milan-credit-model.xlsx" data-dl="Sydney-Westrick-AC-Milan-credit-model.xlsx" target="_blank" rel="noopener">Download</a></li>
 <li><div><b>Burnley FC refinancing: credit memo</b><span>PDF, 11 pages</span></div><a class="btn sm" href="files/Sydney-Westrick-Burnley-credit-memo.pdf" data-dl="Sydney-Westrick-Burnley-credit-memo.pdf" target="_blank" rel="noopener">Download</a></li>
@@ -346,6 +371,167 @@ table.sheet{border-collapse:collapse;width:100%;min-width:760px;font-size:14px;l
 <footer class="band"><div class="wrap">Sydney Westrick. Independent practice analyses written from public filings and press reports. They were not prepared for, or reviewed by, any lender, and they are not investment advice.</div></footer>
 </main>
 
+<section class="view" data-v="derby-read"><div class="band vhead"><div class="wrap"><div><a class="back" href="#reads">Back to club credit reads</a><h1>Club credit read (sample): Derby County</h1><p>As of 15 December 2026. Built from the club's 2025/26 results (year to 30 June 2026) and the press reports named at the end. Conversions at the ECB reference rate of 14 December 2026: £1 = $1.287 = €1.197. For information only. Not investment advice.</p></div><div class="acts"><a class="btn pri sm" href="files/Sydney-Westrick-Derby-County-credit-read.pdf" data-dl="Sydney-Westrick-Derby-County-credit-read.pdf" target="_blank" rel="noopener">Download PDF</a></div></div></div><div class="band"><div class="article"><h2 id="my-call">My call</h2>
+<p>Derby is a club funded month to month by one man, and a sale decides
+who carries that. David Clowes has lent the club £104.4m ($134.4m /
+€125.0m) since 2022, interest free and, per Derbyshire Live, not secured
+on the stadium or training ground. Wages are higher than revenue. So the
+first thing anyone buying or lending here has to settle is what happens
+to that £104.4m on the day the club changes hands.</p>
+<h2 id="the-money">The money</h2>
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Item (2025/26)</th>
+<th style="text-align: right;">£</th>
+<th style="text-align: right;">$</th>
+<th style="text-align: right;">€</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Revenue</td>
+<td style="text-align: right;">£33.6m</td>
+<td style="text-align: right;">$43.3m</td>
+<td style="text-align: right;">€40.2m</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Wages</td>
+<td style="text-align: right;">£36.2m</td>
+<td style="text-align: right;">$46.6m</td>
+<td style="text-align: right;">€43.3m</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Group loss</td>
+<td style="text-align: right;">£22.2m</td>
+<td style="text-align: right;">$28.6m</td>
+<td style="text-align: right;">€26.6m</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Loss the year before</td>
+<td style="text-align: right;">£10.3m</td>
+<td style="text-align: right;">$13.3m</td>
+<td style="text-align: right;">€12.3m</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Owner loans since 2022</td>
+<td style="text-align: right;">£104.4m</td>
+<td style="text-align: right;">$134.4m</td>
+<td style="text-align: right;">€125.0m</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Group net liabilities</td>
+<td style="text-align: right;">£66.6m</td>
+<td style="text-align: right;">$85.7m</td>
+<td style="text-align: right;">€79.7m</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Transfer spend in the year</td>
+<td style="text-align: right;">£14.4m</td>
+<td style="text-align: right;">$18.5m</td>
+<td style="text-align: right;">€17.2m</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Transfer spend after June 30</td>
+<td style="text-align: right;">£16.5m</td>
+<td style="text-align: right;">$21.2m</td>
+<td style="text-align: right;">€19.8m</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Profit on player sales</td>
+<td style="text-align: right;">£2.0m</td>
+<td style="text-align: right;">$2.6m</td>
+<td style="text-align: right;">€2.4m</td>
+</tr>
+</tbody>
+</table>
+<p>Wages ran at about 108% of revenue. Costs were about £61m ($78.5m /
+€73.0m) against that £33.6m, per Derbyshire Live, so the club spent
+about £1.82 for every £1 it brought in. Clowes closed the gap with
+loans. Player sale profit fell from £10.3m to £2m, the cushion Derby
+used the year before.</p>
+<p>Revenue held up. Broadcast money rose to £12.7m ($16.3m / €15.2m) and
+ticketing, hospitality and sponsorship rose 4% to £19.1m ($24.6m /
+€22.9m). Home crowds of about 29,000 are among the biggest in the
+Championship. The trouble is the cost base Derby built on top of
+them.</p>
+<h2 id="who-is-owed-and-in-what-order">Who is owed, and in what
+order</h2>
+<ul>
+<li><strong>The owner.</strong> £104.4m of interest free loans from
+Clowes Developments, reported as unsecured on the stadium and training
+ground. This is the biggest claim on the club by a distance.</li>
+<li><strong>The stadium.</strong> Club and Pride Park sit in the same
+group again since May 2025, under Derby County (The Rams) Holdings
+Limited, owned 100% by Clowes Developments. A buyer should get both. A
+lender should check the stadium is in the deal and free to pledge. The
+club put them back under one roof to ease fans’ worries about the two
+being held apart, and the Supporters’ Board notes refer to a veto on any
+sale of Pride Park.</li>
+<li><strong>Transfer creditors.</strong> £16.5m was spent on players
+after the year end. Anything owed on those deals in instalments won’t
+show until next year’s accounts.</li>
+<li><strong>Everyone else.</strong> Staff, HMRC and trade suppliers.
+Those balances are only in the full accounts.</li>
+</ul>
+<p>Interest free and unsecured owner loans help an outside lender.
+Unless they are formally subordinated, they rank with other unsecured
+creditors and behind any secured lender. The question is whether a buyer
+inherits them, pays them off out of the price, or Clowes converts them
+to equity before the sale.</p>
+<h2 id="what-breaks-first">What breaks first</h2>
+<ol type="1">
+<li><strong>Relegation.</strong> Derby were bottom of the Championship
+in early December and climbed to 21st after a 1-0 win at Blackburn on
+December 12. In Derby’s last League One season, broadcast income was
+£2.9m ($3.7m / €3.5m), against £12.7m now, and the wage bill would not
+shrink as fast.</li>
+<li><strong>The owner stops.</strong> In December 2025 Clowes committed
+to keep funding the club if no investor arrives. That promise is the
+club’s liquidity. If a sale stalls for months, every month of losses is
+another loan Clowes has to choose to make.</li>
+<li><strong>Regulator timing.</strong> Turki Alalshikh’s Lion Sport
+walked away in August 2026 after the Independent Football Regulator’s
+minded to decision took 55 of its 90 days. Alalshikh is back in talks
+and wants a deal before the January window (The Telegraph, Dec 4), but
+still needs full approval (The72, Dec 11). A buyer who wants to spend in
+January may not own the club in January.</li>
+<li><strong>The squad cost cap.</strong> The EFL’s new rule caps squad
+costs at 85% of relevant turnover plus net player trading profit. The
+club says its latest submission was compliant. A new owner who wants to
+spend fast will run into that line, whatever they are willing to put
+in.</li>
+</ol>
+<h2 id="what-id-ask-for-before-lending-or-buying">What I’d ask for
+before lending or buying</h2>
+<ul>
+<li>The loan agreements with Clowes Developments: repayment terms, any
+change of control clause, and whether they convert.</li>
+<li>The transfer payables schedule after the £16.5m summer spend, by
+club and by date.</li>
+<li>The stadium title, any charges on it, and the rent the club pays the
+stadium company.</li>
+<li>Monthly cash flow through June 2027, with and without
+relegation.</li>
+<li>The Squad Cost Ratio submission and how much headroom is left under
+85%.</li>
+</ul>
+<h2 id="what-the-full-read-adds">What the full read adds</h2>
+<p>This sample is built from public numbers. A full Intellifoot credit
+read on a club goes through the filed accounts note by note, maps every
+creditor and charge, runs the cash flow under relegation and sale cases,
+and ends with what a lender would get back if it went wrong. Flat fee,
+about five working days.</p>
+<p>Sources: Derby County financial results 2025/26 (dcfc.co.uk, Dec 8,
+2026); Derby County Supporters’ Board notes Nov and Dec 2025
+(dcfc.co.uk); Derby County club update on Pride Park (dcfc.co.uk, May
+14, 2025); Blasterpost, citing Derbyshire Live, Insider Media and BBC
+Radio Derby (Dec 8, 2026); The Eleven Points (Dec 11, 2026); The
+Telegraph via Yahoo Sports (Dec 4, 2026); The72 (Dec 11, 2026); ESPN/PA
+(Aug 10, 2026); VAVEL (Dec 13, 2026); ECB reference rates (Dec 14,
+2026).</p>
+<p>For information only. Not investment advice.</p>
+</div></div></section>
 <section class="view" data-v="milan-memo"><div class="band vhead"><div class="wrap"><div><a class="back" href="#memos">Back to the memos</a><h1>AC Milan holdco refinancing</h1><p>Credit memo, 11 pages, as of 29 January 2026. Independent practice analyses written from public filings and press reports. They were not prepared for, or reviewed by, any lender, and they are not investment advice.</p></div><div class="acts"><a class="btn sm" href="#milan-model">View the model</a><a class="btn pri sm" href="files/Sydney-Westrick-AC-Milan-credit-memo.pdf" data-dl="Sydney-Westrick-AC-Milan-credit-memo.pdf" target="_blank" rel="noopener">Download PDF</a></div></div></div><div class="band"><div class="reader"><img loading="lazy" decoding="async" src="memo-milan/p-01.jpg" width="1020" height="1320" alt="AC Milan credit memo, page 1 of 11"><img loading="lazy" decoding="async" src="memo-milan/p-02.jpg" width="1020" height="1320" alt="AC Milan credit memo, page 2 of 11"><img loading="lazy" decoding="async" src="memo-milan/p-03.jpg" width="1020" height="1320" alt="AC Milan credit memo, page 3 of 11"><img loading="lazy" decoding="async" src="memo-milan/p-04.jpg" width="1020" height="1320" alt="AC Milan credit memo, page 4 of 11"><img loading="lazy" decoding="async" src="memo-milan/p-05.jpg" width="1020" height="1320" alt="AC Milan credit memo, page 5 of 11"><img loading="lazy" decoding="async" src="memo-milan/p-06.jpg" width="1020" height="1320" alt="AC Milan credit memo, page 6 of 11"><img loading="lazy" decoding="async" src="memo-milan/p-07.jpg" width="1020" height="1320" alt="AC Milan credit memo, page 7 of 11"><img loading="lazy" decoding="async" src="memo-milan/p-08.jpg" width="1020" height="1320" alt="AC Milan credit memo, page 8 of 11"><img loading="lazy" decoding="async" src="memo-milan/p-09.jpg" width="1020" height="1320" alt="AC Milan credit memo, page 9 of 11"><img loading="lazy" decoding="async" src="memo-milan/p-10.jpg" width="1020" height="1320" alt="AC Milan credit memo, page 10 of 11"><img loading="lazy" decoding="async" src="memo-milan/p-11.jpg" width="1020" height="1320" alt="AC Milan credit memo, page 11 of 11"></div></div></section>
 <section class="view" data-v="burnley-memo"><div class="band vhead"><div class="wrap"><div><a class="back" href="#memos">Back to the memos</a><h1>Burnley FC club-level refinancing</h1><p>Credit memo, 11 pages, as of 30 November 2026. Independent practice analyses written from public filings and press reports. They were not prepared for, or reviewed by, any lender, and they are not investment advice.</p></div><div class="acts"><a class="btn sm" href="#burnley-model">View the model</a><a class="btn pri sm" href="files/Sydney-Westrick-Burnley-credit-memo.pdf" data-dl="Sydney-Westrick-Burnley-credit-memo.pdf" target="_blank" rel="noopener">Download PDF</a></div></div></div><div class="band"><div class="reader"><img loading="lazy" decoding="async" src="memo-burnley/p-01.jpg" width="1020" height="1320" alt="Burnley FC credit memo, page 1 of 11"><img loading="lazy" decoding="async" src="memo-burnley/p-02.jpg" width="1020" height="1320" alt="Burnley FC credit memo, page 2 of 11"><img loading="lazy" decoding="async" src="memo-burnley/p-03.jpg" width="1020" height="1320" alt="Burnley FC credit memo, page 3 of 11"><img loading="lazy" decoding="async" src="memo-burnley/p-04.jpg" width="1020" height="1320" alt="Burnley FC credit memo, page 4 of 11"><img loading="lazy" decoding="async" src="memo-burnley/p-05.jpg" width="1020" height="1320" alt="Burnley FC credit memo, page 5 of 11"><img loading="lazy" decoding="async" src="memo-burnley/p-06.jpg" width="1020" height="1320" alt="Burnley FC credit memo, page 6 of 11"><img loading="lazy" decoding="async" src="memo-burnley/p-07.jpg" width="1020" height="1320" alt="Burnley FC credit memo, page 7 of 11"><img loading="lazy" decoding="async" src="memo-burnley/p-08.jpg" width="1020" height="1320" alt="Burnley FC credit memo, page 8 of 11"><img loading="lazy" decoding="async" src="memo-burnley/p-09.jpg" width="1020" height="1320" alt="Burnley FC credit memo, page 9 of 11"><img loading="lazy" decoding="async" src="memo-burnley/p-10.jpg" width="1020" height="1320" alt="Burnley FC credit memo, page 10 of 11"><img loading="lazy" decoding="async" src="memo-burnley/p-11.jpg" width="1020" height="1320" alt="Burnley FC credit memo, page 11 of 11"></div></div></section>
 <section class="view" data-v="dlh-memo"><div class="band vhead"><div class="wrap"><div><a class="back" href="#memos">Back to the memos</a><h1>DLH Holdings bank debt refinancing</h1><p>Credit memo, 11 pages, as of 7 December 2026. A practice, hypothetical memo written from public filings. It was not prepared for, or reviewed by, any lender, and it is not investment advice.</p></div><div class="acts"><a class="btn pri sm" href="files/Sydney-Westrick-DLH-credit-memo.pdf" data-dl="Sydney-Westrick-DLH-credit-memo.pdf" target="_blank" rel="noopener">Download PDF</a><a class="btn sm" href="files/Sydney-Westrick-DLH-credit-model.xlsx" data-dl="Sydney-Westrick-DLH-credit-model.xlsx" target="_blank" rel="noopener">Download Excel</a></div></div></div><div class="band"><div class="reader"><img loading="lazy" decoding="async" src="memo-dlh/p-01.jpg" width="1020" height="1320" alt="DLH Holdings credit memo, page 1 of 11"><img loading="lazy" decoding="async" src="memo-dlh/p-02.jpg" width="1020" height="1320" alt="DLH Holdings credit memo, page 2 of 11"><img loading="lazy" decoding="async" src="memo-dlh/p-03.jpg" width="1020" height="1320" alt="DLH Holdings credit memo, page 3 of 11"><img loading="lazy" decoding="async" src="memo-dlh/p-04.jpg" width="1020" height="1320" alt="DLH Holdings credit memo, page 4 of 11"><img loading="lazy" decoding="async" src="memo-dlh/p-05.jpg" width="1020" height="1320" alt="DLH Holdings credit memo, page 5 of 11"><img loading="lazy" decoding="async" src="memo-dlh/p-06.jpg" width="1020" height="1320" alt="DLH Holdings credit memo, page 6 of 11"><img loading="lazy" decoding="async" src="memo-dlh/p-07.jpg" width="1020" height="1320" alt="DLH Holdings credit memo, page 7 of 11"><img loading="lazy" decoding="async" src="memo-dlh/p-08.jpg" width="1020" height="1320" alt="DLH Holdings credit memo, page 8 of 11"><img loading="lazy" decoding="async" src="memo-dlh/p-09.jpg" width="1020" height="1320" alt="DLH Holdings credit memo, page 9 of 11"><img loading="lazy" decoding="async" src="memo-dlh/p-10.jpg" width="1020" height="1320" alt="DLH Holdings credit memo, page 10 of 11"><img loading="lazy" decoding="async" src="memo-dlh/p-11.jpg" width="1020" height="1320" alt="DLH Holdings credit memo, page 11 of 11"></div></div></section>
